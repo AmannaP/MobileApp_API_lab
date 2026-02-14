@@ -34,8 +34,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 if ($stmt->affected_rows > 0) {
     echo json_encode([
     "success" => true,
-    # add the movie title to the success message
-    "message" => "Movie '$deleted_title' deleted successfully"
+    "message" => "Movie deleted successfully"
     ]);
 } else {
     echo json_encode([
